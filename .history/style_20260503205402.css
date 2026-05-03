@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-around; /* rata horizontal */
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+
+.navbar div:hover {
+    background-color: #555;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.container {
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+}
+
+.biodata, .pengalaman {
+    flex: 1; /* biar sama besar */
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
